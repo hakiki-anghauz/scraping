@@ -1,1 +1,3 @@
 cloudflared.exe service install eyJhIjoiNmQ4NjAzYjQ5YWQ1ZDFkZjQ1ZmQxMWJiYjI5ODI5YWMiLCJ0IjoiNWYxZTcyYTctMTc1OC00OGIzLTkxNjAtZjkxYTcwMjRkNTA2IiwicyI6Ik9ERXlaR1UwTlRNdFpqVTBOeTAwWTJZMExXSXlZbVl0WkdFNFlXUXdaV1k1TUdNMCJ9
+
+https://stackoverflow.com/questions/75752274/rsync-for-windows-that-runs-with-git-for-windows-mingw-tools
